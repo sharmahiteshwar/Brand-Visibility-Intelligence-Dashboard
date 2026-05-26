@@ -1,0 +1,7 @@
+metric,value
+raw_rows,28
+raw_columns,11
+clean_rows,27
+clean_columns,17
+duplicate_rows_removed,1
+remaining_missing_values,27

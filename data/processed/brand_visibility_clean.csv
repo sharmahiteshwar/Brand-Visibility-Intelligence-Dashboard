@@ -1,0 +1,28 @@
+keyword,title,brand,price,raw_price,discount_pct,price_range,rating,reviews,platform,position,visibility_score,top_10_flag,delivery,link,thumbnail,data_source
+Camera,Canon Eos R8 Camera,Canon,1299.0,1499.0,13.34,Luxury,4.7,1820,Best Buy,1,100.0,True,Free pickup,https://example.com/canon-r8,,csv
+Camera,Sony Alpha A7 Iv,Sony,2264.0,2499.0,9.4,Luxury,4.8,2060,Amazon,2,88.89,True,Prime,https://example.com/a7iv,,csv
+Camera,Canon Eos R50,Canon,679.0,799.0,15.02,Premium,4.5,3120,Walmart,4,66.67,True,Free Delivery,https://example.com/r50,,csv
+Camera,Sony Zv-E10,Sony,698.0,749.0,6.81,Premium,4.4,4100,eBay,7,33.33,True,Unknown,https://example.com/zve10,,csv
+Headphones,Sony Wh-1000Xm6 Headphones,Sony,399.0,449.0,11.14,Mid Range,4.8,18900,Amazon,1,100.0,True,Prime,https://example.com/sony-xm6,,csv
+Headphones,Bose Quietcomfort Ultra,Bose,429.0,499.0,14.03,Mid Range,4.7,11300,Best Buy,2,88.89,True,Free pickup,https://example.com/bose-qc,,csv
+Headphones,Apple Airpods Pro 3,Apple,249.0,279.0,10.75,Mid Range,4.6,32000,Target,3,77.78,True,Free Delivery,https://example.com/airpods,,csv
+Headphones,Jbl Tune 770Nc,JBL,129.0,179.0,27.93,Value,4.2,6200,Walmart,5,55.56,True,Paid Delivery,https://example.com/jbl,,csv
+Iphone,Apple Iphone 16 128Gb,Apple,799.0,899.0,11.12,Premium,4.8,12450,Apple,1,100.0,True,Free Delivery,https://example.com/iphone-16,,csv
+Iphone,Samsung Galaxy S25 Ultra,Samsung,1199.0,1299.0,7.7,Luxury,4.7,8900,Amazon,2,88.89,True,Prime,https://example.com/s25,,csv
+Iphone,Apple Iphone 15 !,Apple,699.0,799.0,12.52,Premium,4.6,23100,Amazon,3,77.78,True,Unknown,https://example.com/iphone-15,,csv
+Iphone,Google Pixel 10 Pro,Google,999.0,999.0,0.0,Premium,4.5,5450,Best Buy,4,66.67,True,Free pickup,https://example.com/pixel,,csv
+Iphone,Oneplus 14 5G,OnePlus,649.0,699.0,7.15,Premium,4.3,0,Walmart,6,44.44,True,Paid Delivery,https://example.com/oneplus,,csv
+Laptop,Dell Xps 15 Laptop,Dell,1499.0,1699.0,11.77,Luxury,4.6,3240,Amazon,1,100.0,True,Prime,https://example.com/xps15,,csv
+Laptop,Hp Spectre X360,HP,1249.0,1399.0,10.72,Luxury,4.5,2200,Best Buy,2,88.89,True,Free Delivery,https://example.com/spectre,,csv
+Laptop,Lenovo Thinkpad X1 Carbon,Lenovo,1399.0,1599.0,12.51,Luxury,4.7,1740,Walmart,3,77.78,True,Free Delivery,https://example.com/thinkpad,,csv
+Laptop,Unknown Budget Notebook,Unknown,699.0,699.0,0.0,Premium,4.6,0,Unknown,3,77.78,True,Unknown,https://example.com/bad,,csv
+Laptop,Apple Macbook Air M4,Apple,999.0,1099.0,9.1,Premium,4.8,7560,Apple,4,66.67,True,Free Delivery,https://example.com/macbook-air,,csv
+Laptop,Dell Inspiron 15,Dell,549.0,649.0,15.41,Premium,4.2,5100,Amazon,8,22.22,True,Prime,https://example.com/inspiron,,csv
+Running Shoes,Nike Pegasus 42 Running Shoes,Nike,139.0,160.0,13.12,Value,4.5,9850,Nike,1,100.0,True,Free Delivery,https://example.com/pegasus,,csv
+Running Shoes,Adidas Ultraboost 6,Adidas,189.0,210.0,10.0,Mid Range,4.4,7120,Amazon,2,88.89,True,Prime,https://example.com/ultraboost,,csv
+Running Shoes,Puma Velocity Nitro,Puma,99.0,130.0,23.85,Value,4.1,2450,Target,5,55.56,True,Free Delivery,https://example.com/puma,,csv
+Running Shoes,Nike Revolution 8,Nike,79.29,90.0,11.9,Value,4.0,14340,Walmart,8,22.22,True,Paid Delivery,https://example.com/revolution,,csv
+Tv,Lg Oled C5 55 Inch,LG,1599.0,1899.0,15.8,Luxury,4.8,4550,Best Buy,1,100.0,True,Free Delivery,https://example.com/lg-oled,,csv
+Tv,Samsung Neo Qled 65 Inch,Samsung,1899.0,2199.0,13.64,Luxury,4.7,3875,Amazon,2,88.89,True,Prime,https://example.com/samsung-tv,,csv
+Tv,Sony Bravia Xr 55 Inch,Sony,1499.0,1699.0,11.77,Luxury,4.6,2760,Walmart,4,66.67,True,Free Delivery,https://example.com/bravia,,csv
+Tv,Lg Uhd 50 Inch,LG,399.0,499.0,20.04,Mid Range,4.2,6810,Target,9,11.11,True,Paid Delivery,https://example.com/lg-uhd,,csv
